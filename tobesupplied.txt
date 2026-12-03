@@ -1,0 +1,148 @@
+BIC WEBSITE - CONTENT STILL TO BE SUPPLIED
+==========================================
+Yellow placeholders that must be replaced with real content before
+development-AI-version2 is merged into main.
+
+48 items across 10 pages, listed by menu, then page, then section.
+(The earlier count of 49 included the frame around the photo grid on
+The BIC Experience page, which is not an item in its own right.)
+
+Tick each item off as the content is supplied.
+
+
+------------------------------------------------------------------
+MENU: HOME
+------------------------------------------------------------------
+
+Home  (index.html)  - 2 items
+  Section: Academic excellence, backed by evidence (key figures)
+  [ ] 1. Number of Cambridge Top in the World and Top in the Country awards
+  [ ] 2. AS & A Level pass rate, June 2026 (%)
+
+Academic Excellence  (academic-excellence.html)  - 4 items
+  Section: Excellence you can see (key figures)
+  [ ] 3. Number of Cambridge Top in the World and Top in the Country awards
+  [ ] 4. AS & A Level pass rate, June 2026 (%)
+  Section: Cambridge Top Achiever awards
+  [ ] 5. Recent Top Achiever awards: year, student, subject and award
+  Section: Academic support and assessment
+  [ ] 6. How progress is assessed and reported to parents, and the extra
+         academic support available
+
+University Pathways  (university-pathways.html)  - 1 item
+  Section: Where our students go
+  [ ] 7. Universities and courses recent BIC graduates have gone on to,
+         in South Africa and abroad, ideally by year
+
+The BIC Experience  (bic-experience.html)  - 15 items
+  Section: A college community
+  [ ] 8. Mentors: how mentoring works at BIC
+  [ ] 9. Arts, enrichment and leadership opportunities offered at BIC
+  [ ] 10. Community service projects and how students take part
+  [ ] 11. Events and celebrations: key events in the BIC year
+          (e.g. prize-giving, open days and celebrations)
+  Photos
+  [ ] 12. Photo: students learning in class
+  [ ] 13. Photo: an SLC or college event
+  [ ] 14. Photo: an excursion or camp
+  Section: Safety and student welfare
+  [ ] 15. Security arrangements on each campus, pastoral care and student
+          welfare support, who students can talk to, and how parents are
+          kept informed
+  Section: Value for families
+  [ ] 16. What the fees include and why a BIC education represents good value
+  Section: In their words (testimonials - permission required)
+  [ ] 17. Testimonial from a current student
+  [ ] 18.   - their name and role
+  [ ] 19. Testimonial from a parent
+  [ ] 20.   - their name and role
+  [ ] 21. Testimonial from a former student, with their university
+  [ ] 22.   - their name and role
+
+The People behind BIC  (people.html)  - 19 items
+  Section: Leadership - Principal
+  [ ] 23. Portrait photo
+  [ ] 24. Name
+  [ ] 25. Role (e.g. Principal)
+  [ ] 26. Short biography
+  Section: Leadership - Head of Bryanston Campus
+  [ ] 27. Portrait photo
+  [ ] 28. Name
+  [ ] 29. Role (e.g. Head of Bryanston Campus)
+  [ ] 30. Short biography
+  Section: Leadership - Head of Pretoria Campus
+  [ ] 31. Portrait photo
+  [ ] 32. Name
+  [ ] 33. Role (e.g. Head of Pretoria Campus)
+  [ ] 34. Short biography
+  Section: Leadership - Head of Distance College
+  [ ] 35. Portrait photo
+  [ ] 36. Name
+  [ ] 37. Role (e.g. Head of Distance College)
+  [ ] 38. Short biography
+  Section: Subject specialists
+  [ ] 39. Number of teaching staff, qualifications and subject departments
+  Section: Student Liaison Council
+  [ ] 40. This year's SLC members (with consent)
+  Section: Administration team
+  [ ] 41. Key contacts (e.g. admissions and exams officers)
+
+
+------------------------------------------------------------------
+MENU: BRYANSTON CAMPUS
+------------------------------------------------------------------
+
+Student Life  (bryanston/student-life.html)  - 3 items
+  Section: Student Liaison Council
+  [ ] 42. This year's SLC members and highlights (with consent)
+  Section: Excursions and camps
+  [ ] 43. This year's excursions and camps
+  Section: Community service
+  [ ] 44. Community service projects at Bryanston and how students take part
+
+Fees  (bryanston/fees.html)  - 1 item
+  Section: What your fees support
+  [ ] 45. What tuition includes (e.g. course material, activities, portal
+          access) and payment options
+
+
+------------------------------------------------------------------
+MENU: DISTANCE COLLEGE
+------------------------------------------------------------------
+
+Course Fees  (distance/course-fees.html)  - 1 item
+  Section: What your course fee covers
+  [ ] 46. Any registration or administration fees, and payment options
+
+
+------------------------------------------------------------------
+MENU: PRETORIA CAMPUS
+------------------------------------------------------------------
+
+Home  (pretoria/pretoria-campus.html)  - 1 item
+  Section: University and beyond (key figures)
+  [ ] 47. Number of Pretoria top achievers, June 2026
+
+Fees  (pretoria/fees-pta.html)  - 1 item
+  Section: What your fees support
+  [ ] 48. What tuition includes (e.g. course material, activities, portal
+          access) and payment options
+
+
+------------------------------------------------------------------
+MENU: EXAMINATIONS
+------------------------------------------------------------------
+
+No placeholders.
+
+
+------------------------------------------------------------------
+NOTES
+------------------------------------------------------------------
+- Items 1-2 and 3-4 are the same figures shown on two pages; supply
+  them once and they will be used on both.
+- Items 9-10 (The BIC Experience) and 43-44 (Student Life) cover similar
+  topics: college-wide on the first page, Bryanston-specific on the second.
+- Items 45 and 48 ask for the same information for each campus.
+- Testimonials, SLC member names and student photos need permission or
+  consent from the people shown.
